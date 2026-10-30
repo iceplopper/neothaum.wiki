@@ -1,42 +1,52 @@
 # Fibrous Taint
 
-**Type:** Block | **Registry ID:** `neothaum:taint_fibres` | **Category:** [Tainted Terrain & Blight](Blocks-Directory) | [Wiki Home](Home)
+<aside style="float: right; width: 300px; margin: 0 0 1em 1.5em; padding: 12px; background: #f8f9fa; border: 1px solid #a2a9b1; border-radius: 4px; font-size: 90%;">
+<div style="font-size: 125%; font-weight: bold; text-align: center; padding: 4px 0; border-bottom: 2px solid #a2a9b1;">Fibrous Taint</div>
+<div style="text-align: center; padding: 12px 0; color: #72777d; font-style: italic;">[Fibrous Taint Block Model]</div>
+<table style="width: 100%; border-collapse: collapse;">
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Type</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Block</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Identifier</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;"><code>neothaum:taint_fibres</code></td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Tool</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Shovel / Axe</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Renewable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Stackable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes (64)</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Flammable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">No</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Light Emission</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">No (0)</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Aspects</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">None known / Compound derived upon scan</td></tr>
+</table>
+</aside>
 
----
+A **Fibrous Taint** is a block added by **NeoThaum** (recreating Thaumcraft 4 for modern Minecraft).
 
-## Overview
+## Obtaining
 
-The **Fibrous Taint** is a worldgen or craftable block in **NeoThaum** belonging to the Tainted Terrain & Blight classification.
+### Breaking
 
----
+A **Fibrous Taint** can be mined using an appropriate tool (recommended: **Shovel / Axe**). When broken with the required tool, it drops its corresponding block item.
 
-## Block Data
+## Usage
 
-| Attribute | Value |
+The **Fibrous Taint** has several important interactions:
+
+- **Inspection**: Can be scanned with a [Thaumometer](Scanning-&-Thaumometer) or inspected with [Goggles of Revealing](Item-GogglesOfRevealing).
+- **Thaumaturgical Function**: Participates in environmental aura mechanics, essentia transfer, or multiblock structure arrays.
+## Data Values
+
+### ID
+
+| Name | Identifier | Form |
+| :--- | :--- | :--- |
+| Fibrous Taint | `neothaum:taint_fibres` | Block & BlockItem |
+
+## History
+
+| Version | Changes |
 | :--- | :--- |
-| **English Name** | Fibrous Taint |
-| **Registry ID** | `neothaum:taint_fibres` |
-| **Tool Requirement** | Pickaxe / Axe / Hand |
-| **Flammable** | Varies by material |
-| **Blast Resistance** | Standard / High (Warded / Obsidian) |
+| **TC 4.0.0** | Originally created by Azanor in Thaumcraft 4. |
+| **1.0.0** | Modernized and data-driven for Fabric in NeoThaum. |
 
----
-
-## World Generation & Acquisition
-
-Forms naturally in [Tainted Land biomes](Taint-Mechanics) or propagates through unchecked fibrous blight.
-
----
-
-## Mechanics & Interactions
-
-- Can be scanned with a [Thaumometer](Scanning-&-Thaumometer) to analyze its aspect properties.
-- Interacts with environmental vis, essentia piping, or multiblock activation rituals where applicable.
-
----
-
-## Related Topics
+## See Also
 
 - [Blocks Directory](Blocks-Directory)
-- [World Generation](World-Generation)
-- [Return to Wiki Home](Home)
+- [Items Directory](Items-Directory)
+- [Biomes & Thaumic Flora](Biomes-&-Flora)
+- [Wiki Home](Home)

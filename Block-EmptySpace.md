@@ -1,42 +1,52 @@
 # Empty Space
 
-**Type:** Block | **Registry ID:** `neothaum:empty_space` | **Category:** [Arcane Stone & Building Materials](Blocks-Directory) | [Wiki Home](Home)
+<aside style="float: right; width: 300px; margin: 0 0 1em 1.5em; padding: 12px; background: #f8f9fa; border: 1px solid #a2a9b1; border-radius: 4px; font-size: 90%;">
+<div style="font-size: 125%; font-weight: bold; text-align: center; padding: 4px 0; border-bottom: 2px solid #a2a9b1;">Empty Space</div>
+<div style="text-align: center; padding: 12px 0; color: #72777d; font-style: italic;">[Empty Space Block Model]</div>
+<table style="width: 100%; border-collapse: collapse;">
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Type</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Block</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Identifier</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;"><code>neothaum:empty_space</code></td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Tool</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Pickaxe</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Renewable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Stackable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes (64)</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Flammable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">No</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Light Emission</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">No (0)</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Aspects</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">None known / Compound derived upon scan</td></tr>
+</table>
+</aside>
 
----
+A **Empty Space** is a block added by **NeoThaum** (recreating Thaumcraft 4 for modern Minecraft).
 
-## Overview
+## Obtaining
 
-The **Empty Space** is a worldgen or craftable block in **NeoThaum** belonging to the Arcane Stone & Building Materials classification.
+### Breaking
 
----
+A **Empty Space** can be mined using an appropriate tool (recommended: **Pickaxe**). When broken with the required tool, it drops its corresponding block item.
 
-## Block Data
+## Usage
 
-| Attribute | Value |
+The **Empty Space** has several important interactions:
+
+- **Inspection**: Can be scanned with a [Thaumometer](Scanning-&-Thaumometer) or inspected with [Goggles of Revealing](Item-GogglesOfRevealing).
+- **Thaumaturgical Function**: Participates in environmental aura mechanics, essentia transfer, or multiblock structure arrays.
+## Data Values
+
+### ID
+
+| Name | Identifier | Form |
+| :--- | :--- | :--- |
+| Empty Space | `neothaum:empty_space` | Block & BlockItem |
+
+## History
+
+| Version | Changes |
 | :--- | :--- |
-| **English Name** | Empty Space |
-| **Registry ID** | `neothaum:empty_space` |
-| **Tool Requirement** | Pickaxe / Axe / Hand |
-| **Flammable** | Varies by material |
-| **Blast Resistance** | Standard / High (Warded / Obsidian) |
+| **TC 4.0.0** | Originally created by Azanor in Thaumcraft 4. |
+| **1.0.0** | Modernized and data-driven for Fabric in NeoThaum. |
 
----
-
-## World Generation & Acquisition
-
-Constructed via the [Arcane Worktable](Arcane-Worktable) or assembled as part of a multiblock structure.
-
----
-
-## Mechanics & Interactions
-
-- Can be scanned with a [Thaumometer](Scanning-&-Thaumometer) to analyze its aspect properties.
-- Interacts with environmental vis, essentia piping, or multiblock activation rituals where applicable.
-
----
-
-## Related Topics
+## See Also
 
 - [Blocks Directory](Blocks-Directory)
-- [Artifice](Artifice)
-- [Return to Wiki Home](Home)
+- [Items Directory](Items-Directory)
+- [Biomes & Thaumic Flora](Biomes-&-Flora)
+- [Wiki Home](Home)

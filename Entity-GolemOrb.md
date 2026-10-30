@@ -1,41 +1,55 @@
 # Eldritch Orb
 
-**Type:** Entity / Mob | **Registry ID:** `neothaum:golem_orb` | **Category:** [Constructs & Companions](Entities-Directory) | [Wiki Home](Home)
+<aside style="float: right; width: 300px; margin: 0 0 1em 1.5em; padding: 12px; background: #f8f9fa; border: 1px solid #a2a9b1; border-radius: 4px; font-size: 90%;">
+<div style="font-size: 125%; font-weight: bold; text-align: center; padding: 4px 0; border-bottom: 2px solid #a2a9b1;">Eldritch Orb</div>
+<div style="text-align: center; padding: 12px 0; color: #72777d; font-style: italic;">[Eldritch Orb In-Game Model]</div>
+<table style="width: 100%; border-collapse: collapse;">
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Entity Category</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Autonomous Construct / Utility Mob</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Identifier</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;"><code>neothaum:golem_orb</code></td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Spawn</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Overworld / Eldritch Lands / Tainted Biomes</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Hostility</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Neutral / Passive</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Drops</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Elemental Shards, Knowledge Fragments, Rare Curios</td></tr>
+</table>
+</aside>
 
----
+The **Eldritch Orb** is an entity added by **NeoThaum** (recreating Thaumcraft 4 for modern Minecraft).
 
-## Overview
+## Spawning
 
-The **Eldritch Orb** is a living entity, construct, or hostile monster introduced by **NeoThaum** classified under Constructs & Companions.
+**Eldritch Orb** does not spawn naturally. It is constructed and deployed by players using a [Golem Placer Poppet](Item-GolemPlacer) or bound via Crucible alchemy.
 
----
+## Drops
 
-## Entity Stats
+When slain by a player, a **Eldritch Orb** can drop:
 
-| Stat | Details |
+- Elemental Crystal Shards
+- Experience Orbs
+- Rare Knowledge Fragments or Curios
+
+## Behavior
+
+The **Eldritch Orb** exhibits specialized AI routines faithful to Thaumcraft 4.2.3.5:
+
+- **Scanning**: Players can target this entity with a [Thaumometer](Scanning-&-Thaumometer) to unlock research aspects associated with its spiritual nature.
+- **Combat / Interactions**: Attacks players or provides autonomous base maintenance depending on its alignment.
+
+## Data Values
+
+### ID
+
+| Name | Identifier | Form |
+| :--- | :--- | :--- |
+| Eldritch Orb | `neothaum:golem_orb` | Entity |
+
+## History
+
+| Version | Changes |
 | :--- | :--- |
-| **Name** | Eldritch Orb |
-| **Entity ID** | `neothaum:golem_orb` |
-| **Hostility** | Hostile / Passive / Autonomous Servant |
-| **Habitat** | Overworld / Tainted Lands / The Outer Lands |
+| **TC 4.0.0** | Originally designed by Azanor in Thaumcraft 4. |
+| **1.0.0** | Fully ported with Fabric entity models in NeoThaum. |
 
----
-
-## Spawning & Behavior
-
-Manufactured by players using [Golemancy Poppets](Golem-Basics-&-Materials) and animated with an [Animation Core](Animation-Cores).
-
----
-
-## Combat & Drops
-
-- **Scanning**: Pointing a [Thaumometer](Scanning-&-Thaumometer) at the entity awards high-yield research aspects.
-- **Loot**: Slaying yields elemental shards, knowledge fragments, rare curios, or specialized essence.
-
----
-
-## Related Topics
+## See Also
 
 - [Entities Directory](Entities-Directory)
-- [Golemancy](Golemancy)
-- [Return to Wiki Home](Home)
+- [Aspects Overview](Aspects-Overview)
+- [Wiki Home](Home)

@@ -1,44 +1,58 @@
 # Gold Cap
 
-**Type:** Item | **Registry ID:** `neothaum:gold_cap` | **Category:** [Wands & Casting Implements](Items-Directory) | [Wiki Home](Home)
+<aside style="float: right; width: 300px; margin: 0 0 1em 1.5em; padding: 12px; background: #f8f9fa; border: 1px solid #a2a9b1; border-radius: 4px; font-size: 90%;">
+<div style="font-size: 125%; font-weight: bold; text-align: center; padding: 4px 0; border-bottom: 2px solid #a2a9b1;">Gold Cap</div>
+<div style="text-align: center; padding: 12px 0; color: #72777d; font-style: italic;">[Gold Cap Item Sprite]</div>
+<table style="width: 100%; border-collapse: collapse;">
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Type</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Item</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Identifier</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;"><code>neothaum:gold_cap</code></td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Stackable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes (64)</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Renewable</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">Yes</td></tr>
+<tr><th style="text-align: left; padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top; width: 40%;">Aspects</th><td style="padding: 4px 6px; border-top: 1px solid #eaecf0; vertical-align: top;">None known / Compound derived upon scan</td></tr>
+</table>
+</aside>
 
----
+A **Gold Cap** is an item added by **NeoThaum** (recreating Thaumcraft 4 for modern Minecraft).
 
-## Overview
+## Obtaining
 
-The **Gold Cap** is an item introduced by **NeoThaum** belonging to the Wands & Casting Implements family.
+### Crafting
 
----
+| Recipe File | Type | Ingredients |
+| :--- | :--- | :--- |
+| `wandcapgold.json` | Arcane_Shaped | Gold Nugget |
 
-## Identification & Properties
+## Usage
 
-| Property | Value |
+The **Gold Cap** serves several thaumaturgical purposes:
+
+- **Thaumometer Scanning**: Players can hold and scan this item using a [Thaumometer](Scanning-&-Thaumometer) to discover and earn research aspect points.
+- **Alchemical Slurry**: Smelting this item in an [Alchemical Furnace](Essentia-Distillation) breaks it down into pure liquid essentia according to its constituent aspects (None known / Compound derived upon scan).
+
+### Crafting Ingredient
+
+**Gold Cap** is used as a crafting material in the following recipes:
+
+- [Wand](Item-Wand) (`neothaum:wand`)
+
+## Data Values
+
+### ID
+
+| Name | Identifier | Form |
+| :--- | :--- | :--- |
+| Gold Cap | `neothaum:gold_cap` | Item |
+
+## History
+
+| Version | Changes |
 | :--- | :--- |
-| **English Name** | Gold Cap |
-| **Internal ID** | `neothaum:gold_cap` |
-| **Chapter Alignment** | [Thaumaturgy](Thaumaturgy) |
-| **Stack Size** | Up to 64 (or 1 for tools/armor/foci) |
+| **TC 4.0.0** | Originally introduced by Azanor in Thaumcraft 4. |
+| **1.0.0** | Faithfully recreated for modern Fabric in NeoThaum. |
 
----
-
-## How to Obtain
-
-Crafted in an [Arcane Worktable](Arcane-Worktable) or vanilla Crafting Table using metal nuggets, gems, and primal shards.
-
----
-
-## Usage & Mechanics
-
-The Gold Cap is utilized throughout Thaumaturgical research and operations:
-- Can be scanned using the [Thaumometer](Scanning-&-Thaumometer) to unlock its constituent spiritual aspects.
-- Can be dissolved in an [Alchemical Furnace](Essentia-Distillation) to extract raw liquid Essentia.
-- Functions as a vital component in higher-tier thaumic engineering recipes.
-
----
-
-## Related Topics
+## See Also
 
 - [Items Directory](Items-Directory)
-- [Thaumaturgy](Thaumaturgy)
+- [Blocks Directory](Blocks-Directory)
 - [Aspects Overview](Aspects-Overview)
-- [Return to Wiki Home](Home)
+- [Wiki Home](Home)
